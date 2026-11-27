@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e5f2ff">
+  <meta name="description" content="Sebuah tempat kecil untuk menyimpan cerita dan kenangan Rayden & Aulia.">
+  <title>Our Little Story — Rayden & Aulia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="floating-hearts" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="brand" href="#home"><span class="brand-mark">♡</span> our little story</a>
+    <div class="nav-links"><a href="#story">Our story</a><a href="#memories">Memories</a><a href="#letter">A letter</a></div>
+    <button class="music-button" id="musicToggle" type="button"><span class="music-icon">♫</span><span id="musicLabel">Play music</span></button>
+  </nav>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <span class="eyebrow"><span class="sparkle">✦</span> a little corner of our universe</span>
+        <h1>Every love story is beautiful,<br><em>but ours is my favorite.</em></h1>
+        <p class="hero-subtitle">Untuk Aulia, seseorang yang membuat hari-hari biasa terasa jauh lebih istimewa.</p>
+        <a class="primary-link" href="#story">Mulai perjalanan kita <span>↓</span></a>
+        <div class="hero-note"><span class="tiny-heart">♥</span> dibuat dengan sepenuh hati oleh Rayden</div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-photo-frame">
+          <img src="assets/photos/foto-utama.jpg" alt="Foto Rayden dan Aulia" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="photo-placeholder"><span>♡</span><b>Our favorite moment</b><small>Foto utama kalian di sini</small></div>
+        </div>
+        <div class="floating-note note-top">you + me <span>∞</span></div>
+        <div class="floating-note note-bottom">my safe place ♡</div>
+        <span class="decor-star star-one">✳</span><span class="decor-star star-two">✦</span>
+      </div>
+      <div class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section class="intro section reveal" id="story">
+      <span class="eyebrow">01 — OUR STORY</span>
+      <h2>Awalnya mungkin sederhana,<br><em>tapi kamu jadi luar biasa.</em></h2>
+      <p>Aku nggak tahu bagaimana cerita ini akan terus berjalan. Tapi aku tahu, salah satu hal yang paling aku syukuri adalah bisa mengenal kamu, Aulia. Terima kasih sudah menjadi bagian dari hari-hariku.</p>
+      <div class="date-card">
+        <div class="date-icon">♡</div>
+        <div><span class="date-label">OUR SPECIAL DAY</span><strong>09 February 2025</strong><small>Sejak hari itu, cerita kita dimulai.</small></div>
+        <div class="counter"><strong id="daysTogether">—</strong><span>days together</span></div>
+      </div>
+    </section>
+
+    <section class="memories section" id="memories">
+      <div class="section-heading reveal"><div><span class="eyebrow">02 — LITTLE MOMENTS</span><h2>Our <em>memories.</em></h2></div><p>Hal-hal kecil yang ingin aku simpan<br>lebih lama dari apa pun.</p></div>
+      <div class="gallery">
+        <figure class="memory-card memory-tall reveal"><div class="memory-image"><img src="assets/photos/kenangan-1.jpg" alt="Kenangan pertama" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder"><span>♡</span><b>Our first memory</b><small>Tambahkan foto kenangan 1</small></div></div><figcaption><span>01</span> a moment to remember</figcaption></figure>
+        <figure class="memory-card memory-offset reveal"><div class="memory-image"><img src="assets/photos/kenangan-2.jpg" alt="Kenangan kedua" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder"><span>✦</span><b>Little happiness</b><small>Tambahkan foto kenangan 2</small></div></div><figcaption><span>02</span> happiness looks like us</figcaption></figure>
+        <figure class="memory-card memory-tall reveal"><div class="memory-image"><img src="assets/photos/kenangan-3.jpg" alt="Kenangan ketiga" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder"><span>♡</span><b>My favorite person</b><small>Tambahkan foto kenangan 3</small></div></div><figcaption><span>03</span> you make it special</figcaption></figure>
+      </div>
+      <p class="gallery-hint">Nanti foto asli kalian tinggal dimasukkan ke folder <code>assets/photos</code>.</p>
+    </section>
+
+    <section class="quote-section section reveal">
+      <span class="quote-mark">“</span>
+      <blockquote>Kalau suatu hari nanti kita melihat kembali halaman ini, semoga kita masih bisa tersenyum mengingat betapa banyak hal indah yang pernah kita lewati.</blockquote>
+      <span class="quote-sign">— with love, Rayden ♡</span>
+    </section>
+
+    <section class="letter-section section" id="letter">
+      <div class="letter-decoration">✧</div>
+      <div class="letter-card reveal">
+        <span class="eyebrow">03 — A LITTLE LETTER FOR YOU</span>
+        <h2>Dear, <em>Aulia.</em></h2>
+        <div class="letter-body">
+          <p>Hai, Aulia.</p>
+          <p>Aku membuat halaman kecil ini bukan karena aku punya banyak kata-kata yang sempurna, tapi karena ada banyak hal tentang kita yang ingin aku abadikan.</p>
+          <p>Terima kasih sudah hadir, sudah berbagi cerita, tawa, dan waktu denganku. Aku mungkin nggak selalu bisa menjadi seseorang yang sempurna, tapi aku ingin terus belajar menjadi lebih baik dan menjaga apa yang sedang kita bangun bersama.</p>
+          <p>Semoga kita selalu punya alasan untuk saling memilih, saling memahami, dan menciptakan kenangan-kenangan baru.</p>
+          <p class="letter-end">With all my heart,<br><strong>Rayden</strong> <span>♡</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ending section reveal">
+      <div class="ending-heart">♡</div>
+      <span class="eyebrow">TO BE CONTINUED...</span>
+      <h2>Our story isn't over.<br><em>It's only getting started.</em></h2>
+      <p>Masih banyak halaman yang belum kita tulis.</p>
+      <a class="back-top" href="#home">Kembali ke awal ↑</a>
+    </section>
+  </main>
+
+  <footer><span>made with ♡ by Rayden</span><span>Rayden & Aulia · since 09.02.2025</span></footer>
+
+  <audio id="backgroundMusic" src="assets/music/lagu-kita.mp3" loop preload="none"></audio>
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button class="lightbox-close" aria-label="Tutup foto">×</button><img src="" alt="Foto kenangan diperbesar"></div>
+  <script src="script.js"></script>
+</body>
+</html>
